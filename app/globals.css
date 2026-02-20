@@ -77,6 +77,20 @@ body {
   background-size: cover;
   transform: scale(1.1);
 }
+@media screen and (max-width:540px) {
+  .flower2::before{
+     top: -200px;
+  }
+  .flower::before{
+    top: -110px;
+  }
+  .flower::after{
+    display: none;
+  }
+
+  
+
+}
 .green {
   background: url("/green.png");
   background-size: cover;

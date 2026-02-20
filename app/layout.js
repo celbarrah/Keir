@@ -3,15 +3,6 @@ import "./globals.css";
 import { LoaderProvider } from "@/context/Loader";
 import Loader from "@/components/load";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-jakarta-plus-sans",
@@ -19,8 +10,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "Metaboslim – Keir",
-  description: "Étui de 90 gélules végétales;Efficacité prouvée;Contrôle du cholestérol,Contrôle de la glycémie et Perte de poids",
+  title: "Keir Supplements",
+  description: "Découvrez nos packs conçus pour accompagner vos besoins essentiels.",
   icons: {
     icon: "/favicon.png",       // main icon
     shortcut: "/favicon.png",   // for shortcut/favicon

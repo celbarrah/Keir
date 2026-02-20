@@ -12,9 +12,9 @@ import suplezing from "@/public/suplezing.png"
 const OurProducts = () => {
   return (
     <section className='rounded-3xl bg-white px-2 md:px-10 relative flower2 mt-5 pb-10'>
-      <div className='pt-20 space-y-1.5 pb-5'>
+      <div className='pt-20 space-y-1.5 pb-5 text-center md:text-start'>
         <h2 className='text-[45px]'>Nos produits</h2>
-        <p className='text-gray-500'>Trouvez le pack idéal pour transformer votre quotidien.</p>
+        <p className='text-gray-500'><span className='font-bold'>Des formules ciblées pour répondre aux besoins réels de votre quotidien</span> <br/> Chaque complément a été sélectionné pour son efficacité, sa sécurité et sa qualité.</p>
       </div>
       <div className='grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-20 mt-6 mb-6 z-10'>
             <BookSection title={"Metaboslim"} description={"Étui de 90 gélules végétale"} benefits={["Efficacité prouvée","Contrôle du cholestérol","Contrôle de la glycémie","Perte de poids"]} img={Metabolisme} color="#5FB03A" />
