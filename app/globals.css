@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+
+body {
+  font-family: var(--font-jakarta-plus-sans);
+   scrollbar-color: #0490AE #F3F4F6; /* green thumb, light gray track */
+  scrollbar-width: thin; /* optional: thin, auto, none */
+}
+
+/* Width of scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px; /* for horizontal scrollbar */
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #F3F4F6;
+  border-radius: 6px;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb {
+  background-color: #0490AE;
+  border-radius: 6px;
+  border: 3px solid #F3F4F6; /* optional: creates padding around thumb */
+}
+
+/* Thumb hover */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0490AE;
+}
+
+.radius{
+  border-bottom-left-radius:200px;
+  border-bottom-right-radius:200px;
+}
+.hero_img{
+  background: url("/hero_img.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.flower::before{
+  content: "";
+  width: 275px;
+  height: 200px;
+  position: absolute;
+  top: -20px;
+  right: -105px;
+  background: url("/flower.png");
+  background-position: center;
+  background-size: cover;
+  transform: scale(1.1);
+}
+.flower::after{
+  content: "";
+  width: 275px;
+  height: 200px;
+  position: absolute;
+  bottom: -20px;
+  left: -105px;
+  background: url("/flower2.png");
+  background-position: center;
+  background-size: cover;
+  transform: scale(1.1);
+}
+.flower2::before{
+  content: "";
+  width: 275px;
+  height: 260px;
+  position: absolute;
+  top: -20px;
+  right: -105px;
+  background: url("/flower3.png");
+  background-position: center;
+  background-size: cover;
+  transform: scale(1.1);
+}
+.green {
+  background: url("/green.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.pack_sommeil {
+  background: url("/pack_sommeil.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.pack_Suplefer_Suplezinc {
+  background: url("/pack_Suplefer_Suplezinc.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.degestif {
+  background: url("/degestif.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+
+.Pack_Omegabiol_Suplezinc {
+  background: url("/Pack_Omegabiol_Suplezinc.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.pack_sante {
+  background: url("/pack_sante.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.PackGrossesse {
+  background: url("/PackGrossesse.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px; 
+  width: 80%;
+  /* transform: scale(1.1); */
+}
+.flower3::before{
+  content: "";
+  width: 275px;
+  height: 260px;
+  position: absolute;
+  bottom: -20px;
+  left: -205px;
+  background: url("/flower4.png");
+  background-position: center;
+  background-size: cover;
+  transform: scale(2);
+}
+
+
+
+
